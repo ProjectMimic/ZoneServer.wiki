@@ -7,33 +7,33 @@
 | 9   | 9   | Messaging | Standard Message |
 | 10  | A   | System | Zone In |
 | 11  | B   | System | Server IP |
-| 13  | D   | Character | Character Update |
+| 13  | D   | Character | Character Update From Other Players |
 | 14  | E   | Entities | Mob and NPC Update |
 | 17  | 11  | Unknown |             |
 | 18  | 12  | Unknown |             |
 | 19  | 13  | Administrative | GM Command Help |
 | 20  | 14  | Unknown |             |
 | 22  | 16  | Equip Set | Add to Equip Set |
-| 23  | 17  |          |             |
-| 27  | 1B  |          |             |
-| 28  | 1C  |          |             |
-| 29  | 1D  |          |             |
-| 30  | 1E  |          |             |
-| 31  | 1F  |          |             |
-| 32  | 20  |          |             |
-| 33  | 21  |          |             |
-| 34  | 22  |          |             |
-| 35  | 23  |          |             |
-| 36  | 24  |          |             |
-| 37  | 25  |          |             |
-| 38  | 26  |          |             |
-| 39  | 27  |          |             |
-| 40  | 28  |          |             |
-| 41  | 29  |          |             |
-| 42  | 2A  |          |             |
-| 43  | 2B  |          |             |
-| 44  | 2C  |          |             |
-| 45  | 2D  |          |             |
+| 23  | 17  | Messaging | Chat Message |
+| 27  | 1B  | Player | Player Character Jobs |
+| 28  | 1C  | Inventory | Inventory Sizes |
+| 29  | 1D  | Inventory | Inventory Finish |
+| 30  | 1E  | Inventory | Inventory Modify |
+| 31  | 1F  | Inventory | Inventory Assign |
+| 32  | 20  | Inventory | Inventory Item |
+| 33  | 21  | Trade | Trade Request Other Player |
+| 34  | 22  | Trade | Trade Action |
+| 35  | 23  | Trade | Trade Update |
+| 36  | 24  | Unknown |             |
+| 37  | 25  | Trade | Trade Item Accepted |
+| 38  | 26  | Unknown | PVLV lists this as "Count to 80", but the client handler shows it copying data from the packet and looping |
+| 39  | 27  | Messaging | Caught Fish Message |
+| 40  | 28  | Entity | Action (Attack, Cast Spell, Use Ability, Etc) |
+| 41  | 29  | Messaging | Basic Message |
+| 42  | 2A  | Messaging | Special Message |
+| 43  | 2B  | Unknown |             |
+| 44  | 2C  | Unknown |             |
+| 45  | 2D  | Messaging | Message Debug? |
 | 46  | 2E  |          |             |
 | 47  | 2F  |          |             |
 | 48  | 30  |          |             |
