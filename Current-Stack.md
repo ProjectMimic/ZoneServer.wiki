@@ -1,3 +1,4 @@
 - C# with dotnet 3.1 for core framework
+  - system.io.pipelines for tcp system.threading.channels for udp
 - JavaScript for scripting using MS ClearScript and V8 engine
 - Undecided for storage - potentially NoSQL rather than a RDB
