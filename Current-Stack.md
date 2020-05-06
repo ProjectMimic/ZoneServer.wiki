@@ -1,0 +1,3 @@
+- C# with dotnet 3.1 for core framework
+- JavaScript for scripting using MS ClearScript and V8 engine
+- Undecided for storage - potentially NoSQL rather than a RDB
