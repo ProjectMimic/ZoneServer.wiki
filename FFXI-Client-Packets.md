@@ -1,19 +1,19 @@
 ### Incoming Client Packets
 | ID  | HEX | Category | Description |
 |-----|-----|----------|-------------|
-| 5   | 5   |          |             |
-| 6   | 6   |          |             |
-| 8   | 8   |          |             |
-| 9   | 9   |          |             |
-| 10  | A   |          |             |
-| 11  | B   |          |             |
-| 13  | D   |          |             |
-| 14  | E   |          |             |
-| 17  | 11  |          |             |
-| 18  | 12  |          |             |
-| 19  | 13  |          |             |
-| 20  | 14  |          |             |
-| 22  | 16  |          |             |
+| 5   | 5   | Administrative | Delay Client Send Rate |
+| 6   | 6   | Administrative | Triggers Client to Send Batches of Unknown Coordinates (Packet 0x01F) Every Second for 1.5 Minutes |
+| 8   | 8   | Player | List of Zones Visited |
+| 9   | 9   | Messaging | Standard Message |
+| 10  | A   | System | Zone In |
+| 11  | B   | System | Server IP |
+| 13  | D   | Character | Character Update |
+| 14  | E   | Entities | Mob and NPC Update |
+| 17  | 11  | Unknown |             |
+| 18  | 12  | Unknown |             |
+| 19  | 13  | Administrative | GM Command Help |
+| 20  | 14  | Unknown |             |
+| 22  | 16  | Equip Set | Add to Equip Set |
 | 23  | 17  |          |             |
 | 27  | 1B  |          |             |
 | 28  | 1C  |          |             |
@@ -146,11 +146,11 @@
 | 249 | F9  |          |             |
 | 250 | FA  |          |             |
 | 261 | 105 |          |             |
-| 262 | 106 |          |             |
-| 263 | 107 |          |             |
-| 264 | 108 |          |             |
-| 265 | 109 |          |             |
-| 266 | 10A |          |             |
+| 262 | 106 | Bazaar | Bazaar Purchase |
+| 263 | 107 | Bazaar | Bazaar Close |
+| 264 | 108 | Bazaar | Bazaar Check |
+| 265 | 109 | Bazaar | Bazaar Confirmation (For Other Customers) |
+| 266 | 10A | Bazaar | Bazaar Confirmation (For Seller) |
 | 270 | 10E |          |             |
 | 271 | 10F |          |             |
 | 272 | 110 |          |             |
