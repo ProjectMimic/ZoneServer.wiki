@@ -1,1 +1,1 @@
-## # Zone Server Research Information
+## Zone Server Research Information
