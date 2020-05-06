@@ -33,40 +33,40 @@
 | 42  | 2A  | Messaging | Special Message |
 | 43  | 2B  | Unknown |             |
 | 44  | 2C  | Unknown |             |
-| 45  | 2D  | Messaging | Message Debug? |
-| 46  | 2E  |          |             |
-| 47  | 2F  |          |             |
-| 48  | 30  |          |             |
-| 49  | 31  |          |             |
-| 50  | 32  |          |             |
-| 51  | 33  |          |             |
-| 52  | 34  |          |             |
-| 54  | 36  |          |             |
-| 55  | 37  |          |             |
-| 56  | 38  |          |             |
-| 57  | 39  |          |             |
-| 58  | 3A  |          |             |
-| 59  | 3B  |          |             |
-| 60  | 3C  |          |             |
-| 61  | 3D  |          |             |
-| 62  | 3E  |          |             |
-| 63  | 3F  |          |             |
-| 64  | 40  |          |             |
-| 65  | 41  |          |             |
-| 66  | 42  |          |             |
-| 67  | 43  |          |             |
-| 68  | 44  |          |             |
-| 71  | 47  |          |             |
-| 72  | 48  |          |             |
-| 73  | 49  |          |             |
-| 75  | 4B  |          |             |
-| 76  | 4C  |          |             |
-| 77  | 4D  |          |             |
-| 79  | 4F  |          |             |
-| 80  | 50  |          |             |
-| 81  | 51  |          |             |
-| 82  | 52  |          |             |
-| 83  | 53  |          |             |
+| 45  | 2D  | Messaging | Message Debug? (Used in DSP for exp chain and merit points messages) |
+| 46  | 2E  | Player | Mog House Menu |
+| 47  | 2F  | Player | Chocobo Digging ??? (likely this does other things as well) |
+| 48  | 30  | Synthesis | Start Synth |
+| 49  | 31  | Synthesis | Synth Suggestions |
+| 50  | 32  | Events | Handle Event (NPC Interaction) |
+| 51  | 33  | Events | Handle Event with String Params |
+| 52  | 34  | Events | Handle Event With Params |
+| 54  | 36  | Messaging | Text Message (From MessageID) |
+| 55  | 37  | Player | Character Update |
+| 56  | 38  | Animation | Entity Animation (using 4 character animation name i.e. 'kesu') |
+| 57  | 39  | Animation | Entity Visual (PVLV notes this as "Environmental Animation") |
+| 58  | 3A  | Animation | Independent Animations (can trigger any animation available by id and category) |
+| 59  | 3B  | Unknown |             |
+| 60  | 3C  | Shops | Shop Item List |
+| 61  | 3D  | Shops | Appraise Item |
+| 62  | 3E  | Shops | Shop Menu |
+| 63  | 3F  | Shops | Shop Purchase |
+| 64  | 40  | Unknown |             |
+| 65  | 41  | Blacklist | Blacklist Listings |
+| 66  | 42  | Blacklist | Blacklist Administration |
+| 67  | 43  | Messaging | Caught Monster via Fishing (Possible this has other purposes as a message packet) |
+| 68  | 44  | Player | Additional Job Information (Blu spells, Pup attachments) |
+| 71  | 47  | System | Translation Response |
+| 72  | 48  | Linkshell | Linkshell Concierge List |
+| 73  | 49  | Unknown |             |
+| 75  | 4B  | Delivery Box | Delivery Box Actions |
+| 76  | 4C  | Auction House | Auction House Actions |
+| 77  | 4D  | System | (Info Request) Server Message / Fish Ranking Results Listings (so far) |
+| 79  | 4F  | System | Downloading Data |
+| 80  | 50  | Player | Equip Item |
+| 81  | 51  | Player | Character Appearance |
+| 82  | 52  | System | Release Packet |
+| 83  | 53  | Messaging | System Message (by message ID) |
 | 84  | 54  |          |             |
 | 85  | 55  |          |             |
 | 86  | 56  |          |             |
