@@ -27,7 +27,7 @@
 | 36  | 24  | Unknown |             |
 | 37  | 25  | Trade | Trade Item Accepted |
 | 38  | 26  | Unknown | PVLV lists this as "Count to 80", but the client handler shows it copying data from the packet and looping |
-| 39  | 27  | Messaging | Caught Fish Message |
+| 39  | 27  | Messaging | Name Message |
 | 40  | 28  | Entity | Action (Attack, Cast Spell, Use Ability, Etc) |
 | 41  | 29  | Messaging | Basic Message |
 | 42  | 2A  | Messaging | Special Message |
@@ -67,21 +67,21 @@
 | 81  | 51  | Player | Character Appearance |
 | 82  | 52  | System | Release Packet |
 | 83  | 53  | Messaging | System Message (by message ID) |
-| 84  | 54  |          |             |
-| 85  | 55  |          |             |
-| 86  | 56  |          |             |
-| 87  | 57  |          |             |
-| 88  | 58  |          |             |
-| 89  | 59  |          |             |
-| 90  | 5A  |          |             |
-| 91  | 5B  |          |             |
-| 92  | 5C  |          |             |
-| 93  | 5D  |          |             |
-| 94  | 5E  |          |             |
-| 95  | 5F  |          |             |
-| 96  | 60  |          |             |
-| 97  | 61  |          |             |
-| 98  | 62  |          |             |
+| 84  | 54  | Unknown |             |
+| 85  | 55  | Player | Key Items List |
+| 86  | 56  | Player | Quest and Mission Log |
+| 87  | 57  | System | Weather Change Data |
+| 88  | 58  | Player | Lock On |
+| 89  | 59  | System | World Pass |
+| 90  | 5A  | Player | Emote |
+| 91  | 5B  | Entity | Position (PVLV Call this Spawn, but it has a lot more functionality) |
+| 92  | 5C  | Events | Event Update |
+| 93  | 5D  | Events | Event Update with String Data |
+| 94  | 5E  | System | Campaign/Besieged Map |
+| 95  | 5F  | System | Change Music |
+| 96  | 60  | Unknown |             |
+| 97  | 61  | Player | Character Stats |
+| 98  | 62  | Player | Character Skills |
 | 99  | 63  |          |             |
 | 101 | 65  |          |             |
 | 103 | 67  |          |             |
