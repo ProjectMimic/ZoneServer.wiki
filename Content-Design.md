@@ -92,6 +92,10 @@ Archetypes generally represent monster families but can be more. Archetypes can 
   * attrank
   * accrank
   * mevarank
+* Damage Taken
+  * physical
+  * magical
+  * breath
 * Physical Resistance
   * slash_res
   * pierce_res
