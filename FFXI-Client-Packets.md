@@ -95,7 +95,7 @@
 | 116 | 74  | Unknown | Copies memory |
 | 117 | 75  | Unity | "Unity Start" according to PVLV |
 | 118 | 76  | Party | Member Buffs |
-| 119 | 77  | Unknown | Copies 128 bytes from packet byte 8 onward |
+| 119 | 77  | Unknown | Copies 128 bytes from packet byte 8 onward if byte 4 & 1 |
 | 120 | 78  | Proposal | Start Proposal |
 | 121 | 79  | Proposal | Update Proposal |
 | 129 | 81  |          |             |
