@@ -50,3 +50,6 @@ Every quest should be fully defined within a single script. Common functionality
  * Specifying priority
  * Checking requirements
  * Specify if it is a CS (and should remove the player from the battlefield temporarily)
+
+
+Quests are composed of multiple stages. Each stage is associated with some trigger that starts it. Such as interacting with an NPC causes the quest system to look at all quest stages associated with that NPC and if the player is on that quest stage then the quest stage is started which is usually playing some event. Once the stage finishes it will by default progress to the next stage in the quest or finish the quest if it is the last.
