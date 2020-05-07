@@ -53,3 +53,80 @@ Every quest should be fully defined within a single script. Common functionality
 
 
 Quests are composed of multiple stages. Each stage is associated with some trigger that starts it. Such as interacting with an NPC causes the quest system to look at all quest stages associated with that NPC and if the player is on that quest stage then the quest stage is started which is usually playing some event. Once the stage finishes it will by default progress to the next stage in the quest or finish the quest if it is the last.
+
+# Monster Archetypes
+
+Archetypes generally represent monster families but can be more. Archetypes can inherit from other archetypes. This supports monster families that change from expansion to expansion as well NMs that change aspects of the base family. All archetype proprties can be overwritten in subarchetypes or on individual monsters.
+
+## Properties
+* job
+* subjob
+* (how subjob is used)
+* look (model)
+* model size
+* ecosystem
+* speed
+* subspeed?
+* agressive
+* linking
+* detection method(s)
+* roam behavior
+* attack delay
+* charmable
+* entityFlags?
+* namePrefix?
+* spells
+* abilities (TP moves)
+* Stat ranks
+  * hp_mod (rank?)
+  * mp_mod (rank?)
+  * strrank
+  * dexrank
+  * vitrank
+  * agirank
+  * intrank
+  * mndrank
+  * chrrank
+  * evarank
+  * defrank
+  * attrank
+  * accrank
+* Physical Resistance
+  * slash_res
+  * pierce_res
+  * h2h_res (remove?)
+  * impact_res
+  * breath_res
+* Elemental Resistance
+  * fire_res
+  * ice_res
+  * wind_res
+  * earth_res
+  * lightning_res
+  * water_res
+  * light_res
+  * dark_res
+* Elemental Evasion
+  * fire_eva
+  * ice_eva
+  * wind_eva
+  * earth_eva
+  * lightning_eva
+  * water_eva
+  * light_eva
+  * dark_eva
+* Status Effect Evasion
+  * gravity_eva
+  * bind_eva
+  * stun_eva
+  * silence_eva
+  * paralyze_eva
+  * blind_eva
+  * slow_eva
+  * poison_eva
+  * elegy_eva
+  * requiem_eva
+  * lightsleep_eva
+  * darksleep_eva
+  * addle_eva
+  * terror_eva
