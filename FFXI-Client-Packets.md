@@ -82,22 +82,22 @@
 | 96  | 60  | Unknown |             |
 | 97  | 61  | Player | Character Stats |
 | 98  | 62  | Player | Character Skills |
-| 99  | 63  |          |             |
-| 101 | 65  |          |             |
-| 103 | 67  |          |             |
-| 104 | 68  |          |             |
-| 105 | 69  |          |             |
-| 111 | 6F  |          |             |
-| 112 | 70  |          |             |
-| 113 | 71  |          |             |
-| 114 | 72  |          |             |
-| 115 | 73  |          |             |
-| 116 | 74  |          |             |
-| 117 | 75  |          |             |
-| 118 | 76  |          |             |
-| 119 | 77  |          |             |
-| 120 | 78  |          |             |
-| 121 | 79  |          |             |
+| 99  | 63  | Player | Character Merits (PVLV Calls this Set Update) |
+| 101 | 65  | Entity | Position (PVLV Calls this Char Position, but it calls same method as 0x5B, with exception of setting a variable beforehand) |
+| 103 | 67  | Character | Character "Sync" Packet |
+| 104 | 68  | Pet | Pet "Sync" Packet (Both this and 0x67 use the exact same packet handler.  Only difference in functionality is the flags cause branching logic) |
+| 105 | 69  | Unknown | Seems to copy memory directly from packet to a specified location (testing random values fruitless thus far) |
+| 111 | 6F  | Synthesis | Synthesis Message |
+| 112 | 70  | Synthesis | Synthesis Results Message |
+| 113 | 71  | System | Campaign Map |
+| 114 | 72  | Unknown | Appears to be RoE related |
+| 115 | 73  | Unknown | Copies memory |
+| 116 | 74  | Unknown | Copies memory |
+| 117 | 75  | Unity | "Unity Start" according to PVLV |
+| 118 | 76  | Party | Member Buffs |
+| 119 | 77  | Unknown | Copies 128 bytes from packet byte 8 onward |
+| 120 | 78  | Proposal | Start Proposal |
+| 121 | 79  | Proposal | Update Proposal |
 | 129 | 81  |          |             |
 | 130 | 82  |          |             |
 | 131 | 83  |          |             |
