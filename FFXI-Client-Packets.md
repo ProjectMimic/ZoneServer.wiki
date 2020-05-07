@@ -98,23 +98,23 @@
 | 119 | 77  | Unknown | Copies 128 bytes from packet byte 8 onward if byte 4 & 1 |
 | 120 | 78  | Proposal | Start Proposal |
 | 121 | 79  | Proposal | Update Proposal |
-| 129 | 81  |          |             |
-| 130 | 82  |          |             |
-| 131 | 83  |          |             |
-| 132 | 84  |          |             |
-| 133 | 85  |          |             |
-| 134 | 86  |          |             |
-| 140 | 8C  |          |             |
-| 141 | 8D  |          |             |
-| 150 | 96  |          |             |
-| 151 | 97  |          |             |
-| 152 | 98  |          |             |
-| 153 | 99  |          |             |
-| 154 | 9A  |          |             |
-| 155 | 9B  |          |             |
-| 156 | 9C  |          |             |
-| 157 | 9D  |          |             |
-| 158 | 9E  |          |             |
+| 129 | 81  | Fishing | Original Fish Bite Info Packet (Possibly still used by goldfish scooping) |
+| 130 | 82  | Guild Shop | Guild Menu Buy Update |
+| 131 | 83  | Guild Shop | Guild Menu Buy |
+| 132 | 84  | Guild Shop | Guild Menu Sell Update |
+| 133 | 85  | Guild Shop | Guild Menu Sell |
+| 134 | 86  | Guild Shop | Guild Menu |
+| 140 | 8C  | Merits | Merit Points Categories |
+| 141 | 8D  | Job Points | Job Points Listing |
+| 150 | 96  | Unknown | Calls Mystery Packet Handler |
+| 151 | 97  | Unknown | Calls Mystery Packet Handler |
+| 152 | 98  | Unknown | Calls Mystery Packet Handler |
+| 153 | 99  | Unknown | Calls Mystery Packet Handler |
+| 154 | 9A  | Unknown | Calls Mystery Packet Handler |
+| 155 | 9B  | Unknown | Calls Mystery Packet Handler |
+| 156 | 9C  | Unknown | Calls Mystery Packet Handler |
+| 157 | 9D  | Unknown | Calls Mystery Packet Handler |
+| 158 | 9E  | Unknown | Calls Mystery Packet Handler |
 | 160 | A0  |          |             |
 | 170 | AA  |          |             |
 | 171 | AB  |          |             |
