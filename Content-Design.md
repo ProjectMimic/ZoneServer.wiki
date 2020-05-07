@@ -91,9 +91,11 @@ Archetypes generally represent monster families but can be more. Archetypes can 
   * defrank
   * attrank
   * accrank
+  * mevarank
 * Physical Resistance
   * slash_res
   * pierce_res
+  * ranged_res
   * h2h_res (remove?)
   * impact_res
   * breath_res
@@ -121,7 +123,8 @@ Archetypes generally represent monster families but can be more. Archetypes can 
   * stun_eva
   * silence_eva
   * paralyze_eva
-  * blind_eva
+  * darkblind_eva
+  * lightblind_eva
   * slow_eva
   * poison_eva
   * elegy_eva
@@ -130,3 +133,5 @@ Archetypes generally represent monster families but can be more. Archetypes can 
   * darksleep_eva
   * addle_eva
   * terror_eva
+  * statdrain_eva
+  * plague_eva
