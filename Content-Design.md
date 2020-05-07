@@ -1,4 +1,4 @@
-Content directory layout
+# Content directory layout
 
 ```
 era/
@@ -35,3 +35,18 @@ function onMobDespawn(mob)
     GetNPCByID(ID.npc.SOZU_ROGBERRY_QM):updateNPCHideTime(FORCE_SPAWN_QM_RESET_TIME)
 end
 ```
+
+
+# Quests
+
+Every quest should be fully defined within a single script. Common functionality should be streamlined to be as simple as possible to implement including:
+ * Interacting with an NPC
+ * Trading an NPC
+ * Starting/progressing/finishing a quest
+ * Receiving an item/key item
+ * Entering a region
+ * Zoning in
+ * Mob death
+ * Specifying priority
+ * Checking requirements
+ * Specify if it is a CS (and should remove the player from the battlefield temporarily)
