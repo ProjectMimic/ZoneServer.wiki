@@ -1,4 +1,16 @@
-# Content directory layout
+# Design Goals
+Our primary goal for content is to streamline the creation process. The secondary goal is to support easy sever customization while still being able to pull in current mimic. These goals will be achieved by following the proceeding methods:
+* DRY (Don't Repeat Yourself) Scripts
+* Hierarchical Script Loading
+* Hot Reloading
+* Client DAT parsing
+* Solid content framework
+
+# Content Structure
+
+Content will be divided into official patches found [here](https://forum.square-enix.com/ffxi/threads/17021?_ga=2.38269797.795809315.1588960709-119648441.1585938086) and more recent updates [here](https://forum.square-enix.com/ffxi/forums/84-Version-Updates). Monthly patches should likely be grouped in some manner; however, this can be decided at a later date. Each patch will be loaded chronologically building on content in previous patches.
+
+## Content directory layout
 
 ```
 era/
@@ -21,21 +33,21 @@ era/
   jobs/
 ```
 
-info.js contains a date as well as a description. The date is used to determine the load priority for era folders with them being loaded chronologically.
+## Patch Metadata
+Metadata pertaining to a patch will be located info.js which contains a date and description. The date is used to determine the load priority for patches.
 
-Scripts will contain delegates that are stored on the entity and they will support preloading, postloading and overloading. This means that existing functionality can be extended upon or completely overwritten in later era scripts.
+## Content Loading
+Content within each patch builds on the previous patches. One example would be the patch where Sozu Rogberry is changed to be a forced spawn from a ???. Inside this patch it would contain a script to add the corresponding ??? npc, another for the mob dropping the pop item, and one more to disable the placeholder monster from spawning as Sozu Rogberry.
 
-One example would be having an "era" which would contain a patch for Sozu Rogberry as a pop NM. Inside it'd contain the scripts including adding the ??? npc, another for the mob dropping the pop item one to disable the PH from popping Sozu. This would allow for server admin to choose to keep the entire era, remove the era or choose to delete these specific scripts to make Sozu be a PH NM once more. This would also support custom changes by creating a custom era where any changes could easily be placed and distributed.
+In order to fully support building on previous content, most script data can easily be overwritten or expanded upon. Scripts with logic (functions) will have delegates that are stored on the entity and they will support preloading, postloading and overloading. This means that existing logic can be extended upon or completely overwritten. Overloading a function completely replaces the functionality whereas preloading runs the new function before all previous functions and similarly postloading occurs after.
 
-```
-// sozu_rogberry.js
+## Filtering Content
 
-@overload
-function onMobDespawn(mob)
-    GetNPCByID(ID.npc.SOZU_ROGBERRY_QM):updateNPCHideTime(FORCE_SPAWN_QM_RESET_TIME)
-end
-```
+Each server is going to want to customize which content they would like to have enabled. This can be done by providing ignore paths that are used while loading content. These ignore paths support wildcards allowing for entire patches to be ignored.
 
+## Custom Content
+
+Servers can provide custom content by supplying their own patch. This content will not conflict with any official mimic content but will be able to fully change whatever they choose to.
 
 # Quests
 
