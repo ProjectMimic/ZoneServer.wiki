@@ -124,6 +124,7 @@ Archetypes generally represent monster families but can be more. Archetypes can 
   * water_res
   * light_res
   * dark_res
+  * nonelemental_res
 * Elemental Evasion
   * fire_eva
   * ice_eva
@@ -133,6 +134,7 @@ Archetypes generally represent monster families but can be more. Archetypes can 
   * water_eva
   * light_eva
   * dark_eva
+  * nonelemental_eva
 * Status Effect Evasion
   * gravity_eva
   * bind_eva
