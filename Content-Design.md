@@ -1,3 +1,10 @@
+#### Table of Contents
+[Design Goals](#design-goals)  
+[Content Structure](#content-structure)  
+[Monsters](#monsters)  
+[Spells](#Spells)  
+[Quests](#Quests)  
+
 # Design Goals
 Our primary goal for content is to streamline the creation process. The secondary goal is to support easy sever customization while still being able to pull in current mimic. These goals will be achieved by following the proceeding methods:
 * DRY (Don't Repeat Yourself) Scripts
@@ -48,23 +55,6 @@ Each server is going to want to customize which content they would like to have 
 ## Custom Content
 
 Servers can provide custom content by supplying their own patch. This content will not conflict with any official mimic content but will be able to fully change whatever they choose to.
-
-# Quests
-
-Every quest should be fully defined within a single script. Common functionality should be streamlined to be as simple as possible to implement including:
- * Interacting with an NPC
- * Trading an NPC
- * Starting/progressing/finishing a quest
- * Receiving an item/key item
- * Entering a region
- * Zoning in
- * Mob death
- * Specifying priority
- * Checking requirements
- * Specify if it is a CS (and should remove the player from the battlefield temporarily)
-
-
-Quests are composed of multiple stages. Each stage is associated with some trigger that starts it. Such as interacting with an NPC causes the quest system to look at all quest stages associated with that NPC and if the player is on that quest stage then the quest stage is started which is usually playing some event. Once the stage finishes it will by default progress to the next stage in the quest or finish the quest if it is the last.
 
 # Monster Archetypes
 
@@ -184,3 +174,20 @@ Spells generally only have a few properties that need to be set. Spells generall
  * special params for each spell type
  * spell check function
  * spell cast function
+
+# Quests
+
+Every quest should be fully defined within a single script. Common functionality should be streamlined to be as simple as possible to implement including:
+ * Interacting with an NPC
+ * Trading an NPC
+ * Starting/progressing/finishing a quest
+ * Receiving an item/key item
+ * Entering a region
+ * Zoning in
+ * Mob death
+ * Specifying priority
+ * Checking requirements
+ * Specify if it is a CS (and should remove the player from the battlefield temporarily)
+
+
+Quests are composed of multiple stages. Each stage is associated with some trigger that starts it. Such as interacting with an NPC causes the quest system to look at all quest stages associated with that NPC and if the player is on that quest stage then the quest stage is started which is usually playing some event. Once the stage finishes it will by default progress to the next stage in the quest or finish the quest if it is the last.
