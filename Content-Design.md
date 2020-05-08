@@ -61,7 +61,7 @@ Archetypes generally represent monster families but can be more. Archetypes can 
 ## Properties
 * job
 * secondary job
-* (how secondary job is used)
+* how jobs are used
 * look (model)
 * model size
 * ecosystem
