@@ -56,12 +56,12 @@ Quests are composed of multiple stages. Each stage is associated with some trigg
 
 # Monster Archetypes
 
-Archetypes generally represent monster families but can be more. Archetypes can inherit from other archetypes. This supports monster families that change from expansion to expansion as well NMs that change aspects of the base family. All archetype proprties can be overwritten in subarchetypes or on individual monsters.
+Archetypes generally represent monster families but can be more. Archetypes can inherit from other archetypes. This supports monster families that change from expansion to expansion as well NMs that change aspects of the base family. All archetype properties can be overwritten in subarchetypes or on individual monsters.
 
 ## Properties
 * job
-* subjob
-* (how subjob is used)
+* secondary job
+* (how secondary job is used)
 * look (model)
 * model size
 * ecosystem
