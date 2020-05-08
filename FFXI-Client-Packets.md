@@ -115,18 +115,18 @@
 | 156 | 9C  | Unknown | Calls Mystery Packet Handler |
 | 157 | 9D  | Unknown | Calls Mystery Packet Handler |
 | 158 | 9E  | Unknown | Calls Mystery Packet Handler |
-| 160 | A0  |          |             |
-| 170 | AA  |          |             |
-| 171 | AB  |          |             |
-| 172 | AC  |          |             |
-| 173 | AD  |          |             |
-| 174 | AE  |          |             |
-| 180 | B4  |          |             |
-| 181 | B5  |          |             |
-| 182 | B6  |          |             |
-| 183 | B7  |          |             |
-| 191 | BF  |          |             |
-| 200 | C8  |          |             |
+| 160 | A0  | Party | Party Map Location |
+| 170 | AA  | Player | Player Spell List |
+| 171 | AB  | Unknown |             |
+| 172 | AC  | Player | Player Ability List |
+| 173 | AD  | Unknown |             |
+| 174 | AE  | Player | Mount List |
+| 180 | B4  | System | Menu Configuration (new adventurer/mentor status/auto-target/etc) |
+| 181 | B5  | Help Desk | Help Desk Configuration (includes open counts and repositioning time) |
+| 182 | B6  | Help Desk | GM Help Desk Message |
+| 183 | B7  | Unknown |             |
+| 191 | BF  | Instances | Reservation Response |
+| 200 | C8  | Party | Define Party |
 | 201 | C9  |          |             |
 | 202 | CA  |          |             |
 | 204 | CC  |          |             |
