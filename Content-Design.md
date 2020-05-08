@@ -153,3 +153,34 @@ Archetypes generally represent monster families but can be more. Archetypes can 
   * terror_eva
   * statdrain_eva
   * plague_eva
+
+# Spells
+
+Spells generally only have a few properties that need to be set. Spells generally fall into a type such as a damaging spell, buff, or debuff. These different spell types are supported out of the box and only require the properties needed for that type to be set. If a spell does not fit into one of these predefined types then it can provide its own check and/or cast functions.
+
+## Properties
+ * name
+ * which jobs can use it
+ * requirements to be able to use it (merit or addendum)
+ * group (white, black, summoning, etc.)
+ * element
+ * which zones the spell can be used in (summoning magic cant be used in towns)
+ * valid targets (who can be targeted with the spell self, allies, enemies)
+ * skill (which magic skill is it associated with)
+ * mp cost
+ * cast time
+ * recast time
+ * message
+ * magic burst message
+ * animation
+ * animationTime?
+ * is area of effect spell
+ * base?
+ * multiplier?
+ * generated CE
+ * generated VE
+ * range
+ * spell type
+ * special params for each spell type
+ * spell check function
+ * spell cast function
