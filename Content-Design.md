@@ -13,7 +13,7 @@ Content will be divided into official patches found [here](https://forum.square-
 ## Content directory layout
 
 ```
-era/
+patch/
   info.js
   zones/
     <zone>/
