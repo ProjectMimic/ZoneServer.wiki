@@ -56,7 +56,7 @@ Each server is going to want to customize which content they would like to have 
 
 Servers can provide custom content by supplying their own patch. This content will not conflict with any official mimic content but will be able to fully change whatever they choose to.
 
-# Monster Archetypes
+# Monsters
 
 Archetypes generally represent monster families but can be more. Archetypes can inherit from other archetypes. This supports monster families that change from expansion to expansion as well NMs that change aspects of the base family. All archetype properties can be overwritten in subarchetypes or on individual monsters.
 
