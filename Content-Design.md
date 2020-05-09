@@ -1,10 +1,11 @@
 #### Table of Contents
 [Design Goals](#design-goals)  
 [Content Structure](#content-structure)  
-[Abilities](#abilities)  
+[Actions](#actions)  
 [Battlefields](#battlefields)  
 [Equipment](#equipment)  
 [Items](#items)  
+[Jobs](#jobs)  
 [Monsters](#monsters)  
 [Quests](#quests)  
 [Regions](#regions)  
@@ -63,10 +64,41 @@ Each server is going to want to customize which content they would like to have 
 
 Servers can provide custom content by supplying their own patch. This content will not conflict with any official mimic content but will be able to fully change whatever they choose to.
 
-# Abilities
+# Actions
+
+This encompasses any action that can be performed by any entity including player abilities, weaponskills, and monster skills. Every action interface is identical allowing for any entity to use any action. Actions generally fall into a predefined type such as a weaponskill, damage, buff, or debuff and logic is provided for each of these. If an action does not fit into one of these predefined types then it can provide its own check and/or use functions.
+
+## Properties
+* id
+* name
+* animation
+* animation time
+* prepare time
+* valid targets
+* is area of effect
+* type of area of affect
+* primary skillchain
+* secondary skillchain
+* tertiary skillchain
+* knockback
+* range
+* action type
+* action check
+* action use
+
 # Battlefields
 # Equipment
 # Items
+# Jobs
+
+* id
+* name
+* spells
+* abilities
+* skills
+* traits
+* job points
+
 # Monsters
 
 Archetypes generally represent monster families but can be more. Archetypes can inherit from other archetypes. This supports monster families that change from expansion to expansion as well NMs that change aspects of the base family. All archetype properties can be overwritten in subarchetypes or on individual monsters.
@@ -178,6 +210,7 @@ Quests are composed of multiple stages. Each stage is associated with some trigg
 Spells generally only have a few properties that need to be set. Spells generally fall into a type such as a damaging spell, buff, or debuff. These different spell types are supported out of the box and only require the properties needed for that type to be set. If a spell does not fit into one of these predefined types then it can provide its own check and/or cast functions.
 
 ## Properties
+ * id
  * name
  * which jobs can use it
  * requirements to be able to use it (merit or addendum)
