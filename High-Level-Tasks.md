@@ -4,6 +4,7 @@
 * Systems Support
 * Database Connection
 * Zone loading
+* World Server
 
 ## Netcode
 * Establish Connection
@@ -11,6 +12,7 @@
 * Packet Research
 * Packet Handling
 * Update Packets
+* World and Zone server communication
 
 ## Content Support
 * Load Content Scripts
