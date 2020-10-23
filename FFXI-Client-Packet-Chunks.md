@@ -2,7 +2,7 @@
 | ID  | HEX | Category | Description |
 |-----|-----|----------|-------------|
 | 5   | 5   | Administrative | Delay Client Send Rate |
-| 6   | 6   | Administrative | Triggers Client to Send Batches of Unknown Coordinates (Packet 0x01F) Every Second for 1.5 Minutes |
+| 6   | 6   | Administrative | Triggers Client to Send Batches of Unknown Coordinates (Chunk 0x01F) Every Second for 1.5 Minutes |
 | 8   | 8   | Player | List of Zones Visited |
 | 9   | 9   | Messaging | Standard Message |
 | 10  | A   | System | Zone In |
@@ -26,7 +26,7 @@
 | 35  | 23  | Trade | Trade Update |
 | 36  | 24  | Unknown |             |
 | 37  | 25  | Trade | Trade Item Accepted |
-| 38  | 26  | Unknown | PVLV lists this as "Count to 80", but the client handler shows it copying data from the packet and looping |
+| 38  | 26  | Unknown | PVLV lists this as "Count to 80", but the client handler shows it copying data from the chunk and looping |
 | 39  | 27  | Messaging | Name Message |
 | 40  | 28  | Entity | Action (Attack, Cast Spell, Use Ability, Etc) |
 | 41  | 29  | Messaging | Basic Message |
@@ -54,7 +54,7 @@
 | 64  | 40  | Unknown |             |
 | 65  | 41  | Blacklist | Blacklist Listings |
 | 66  | 42  | Blacklist | Blacklist Administration |
-| 67  | 43  | Messaging | Caught Monster via Fishing (Possible this has other purposes as a message packet) |
+| 67  | 43  | Messaging | Caught Monster via Fishing (Possible this has other purposes as a message chunk) |
 | 68  | 44  | Player | Additional Job Information (Blu spells, Pup attachments) |
 | 71  | 47  | System | Translation Response |
 | 72  | 48  | Linkshell | Linkshell Concierge List |
@@ -65,7 +65,7 @@
 | 79  | 4F  | System | Downloading Data |
 | 80  | 50  | Player | Equip Item |
 | 81  | 51  | Player | Character Appearance |
-| 82  | 52  | System | Release Packet |
+| 82  | 52  | System | Release Chunk |
 | 83  | 53  | Messaging | System Message (by message ID) |
 | 84  | 54  | Unknown |             |
 | 85  | 55  | Player | Key Items List |
@@ -84,9 +84,9 @@
 | 98  | 62  | Player | Character Skills |
 | 99  | 63  | Player | Character Merits (PVLV Calls this Set Update) |
 | 101 | 65  | Entity | Position (PVLV Calls this Char Position, but it calls same method as 0x5B, with exception of setting a variable beforehand) |
-| 103 | 67  | Character | Character "Sync" Packet |
-| 104 | 68  | Pet | Pet "Sync" Packet (Both this and 0x67 use the exact same packet handler.  Only difference in functionality is the flags cause branching logic) |
-| 105 | 69  | Unknown | Seems to copy memory directly from packet to a specified location (testing random values fruitless thus far) |
+| 103 | 67  | Character | Character "Sync" Chunk |
+| 104 | 68  | Pet | Pet "Sync" Chunk (Both this and 0x67 use the exact same chunk handler.  Only difference in functionality is the flags cause branching logic) |
+| 105 | 69  | Unknown | Seems to copy memory directly from chunk to a specified location (testing random values fruitless thus far) |
 | 111 | 6F  | Synthesis | Synthesis Message |
 | 112 | 70  | Synthesis | Synthesis Results Message |
 | 113 | 71  | System | Campaign Map |
@@ -95,10 +95,10 @@
 | 116 | 74  | Unknown | Copies memory |
 | 117 | 75  | Unity | "Unity Start" according to PVLV |
 | 118 | 76  | Party | Member Buffs |
-| 119 | 77  | Unknown | Copies 128 bytes from packet byte 8 onward if byte 4 & 1 |
+| 119 | 77  | Unknown | Copies 128 bytes from chunk byte 8 onward if byte 4 & 1 |
 | 120 | 78  | Proposal | Start Proposal |
 | 121 | 79  | Proposal | Update Proposal |
-| 129 | 81  | Fishing | Original Fish Bite Info Packet (Possibly still used by goldfish scooping) |
+| 129 | 81  | Fishing | Original Fish Bite Info Chunk (Possibly still used by goldfish scooping) |
 | 130 | 82  | Guild Shop | Guild Menu Buy Update |
 | 131 | 83  | Guild Shop | Guild Menu Buy |
 | 132 | 84  | Guild Shop | Guild Menu Sell Update |
@@ -106,15 +106,15 @@
 | 134 | 86  | Guild Shop | Guild Menu |
 | 140 | 8C  | Merits | Merit Points Categories |
 | 141 | 8D  | Job Points | Job Points Listing |
-| 150 | 96  | Unknown | Calls Mystery Packet Handler |
-| 151 | 97  | Unknown | Calls Mystery Packet Handler |
-| 152 | 98  | Unknown | Calls Mystery Packet Handler |
-| 153 | 99  | Unknown | Calls Mystery Packet Handler |
-| 154 | 9A  | Unknown | Calls Mystery Packet Handler |
-| 155 | 9B  | Unknown | Calls Mystery Packet Handler |
-| 156 | 9C  | Unknown | Calls Mystery Packet Handler |
-| 157 | 9D  | Unknown | Calls Mystery Packet Handler |
-| 158 | 9E  | Unknown | Calls Mystery Packet Handler |
+| 150 | 96  | Unknown | Calls Mystery Chunk Handler |
+| 151 | 97  | Unknown | Calls Mystery Chunk Handler |
+| 152 | 98  | Unknown | Calls Mystery Chunk Handler |
+| 153 | 99  | Unknown | Calls Mystery Chunk Handler |
+| 154 | 9A  | Unknown | Calls Mystery Chunk Handler |
+| 155 | 9B  | Unknown | Calls Mystery Chunk Handler |
+| 156 | 9C  | Unknown | Calls Mystery Chunk Handler |
+| 157 | 9D  | Unknown | Calls Mystery Chunk Handler |
+| 158 | 9E  | Unknown | Calls Mystery Chunk Handler |
 | 160 | A0  | Party | Party Map Location |
 | 170 | AA  | Player | Player Spell List |
 | 171 | AB  | Unknown |             |
@@ -168,7 +168,7 @@
 | 285 | 11D |          |             |
 | 286 | 11E |          |             |
 
-### Outgoing Client Packets
+### Outgoing Client Chunks
 | ID  | HEX | Category | Description |
 |-----|-----|----------|-------------|
 | 5   | 5   |          |             |
